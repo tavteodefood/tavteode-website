@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#641f2d">
+<title>TAVTEODE — Business Opportunity Platform</title>
+<style>
+:root{--wine:#641f2d;--wine2:#7b2d3d;--cream:#f5f0e8;--paper:#fffdf9;--ink:#282326;--muted:#766d6d;--line:#e7ddd6;--gold:#b99a69}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--cream);color:var(--ink);font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;line-height:1.6}
+a{color:inherit;text-decoration:none}.wrap{width:min(1120px,92%);margin:auto}
+header{position:sticky;top:0;z-index:20;background:rgba(255,253,249,.94);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.nav{height:72px;display:flex;align-items:center;justify-content:space-between;gap:18px}.brand{font-family:Georgia,serif;letter-spacing:2px;font-weight:700;color:var(--wine);font-size:19px}.brand small{display:block;font:10px system-ui;letter-spacing:4px;color:var(--muted);margin-top:-3px}
+.links{display:flex;gap:24px;font-size:13px;color:#574d4e}.links a:hover{color:var(--wine)}.navcta,.btn{background:var(--wine);color:white;border:0;border-radius:5px;padding:12px 18px;font-weight:650;font-size:13px;cursor:pointer;display:inline-block}.navcta:hover,.btn:hover{background:var(--wine2)}
+.hero{background:linear-gradient(115deg,rgba(50,16,24,.97),rgba(100,31,45,.93));color:#fff;padding:86px 0 82px;position:relative;overflow:hidden}
+.hero:after{content:"T";position:absolute;right:7%;top:-100px;font:420px Georgia,serif;color:rgba(255,255,255,.045);pointer-events:none}
+.eyebrow{font-size:11px;letter-spacing:3px;text-transform:uppercase;color:#d9c29f;font-weight:700}.hero h1{font:clamp(38px,6vw,68px)/1.08 Georgia,serif;max-width:720px;margin:20px 0}.hero p{max-width:570px;color:#eee0df;font-size:16px}.hero-actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}.btn.light{background:var(--cream);color:var(--wine)}.disclaimer{font-size:11px!important;color:#d4c2c1!important;margin-top:18px}
+section{padding:70px 0}.section-head{max-width:680px;margin-bottom:30px}.kicker{color:var(--wine);font-size:11px;letter-spacing:2.5px;font-weight:800;text-transform:uppercase}.section-head h2{font:clamp(28px,4vw,42px)/1.15 Georgia,serif;margin:10px 0;color:#38272a}.section-head p{color:var(--muted);margin:0}
+.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}.tile,.panel{background:var(--paper);border:1px solid var(--line);border-radius:8px;padding:22px}.num{font:26px Georgia;color:var(--gold)}.tile h3{font:20px Georgia;margin:10px 0 7px;color:var(--wine)}.tile p{font-size:13px;color:var(--muted);margin:0}
+.soft{background:#eee7df}.two{display:grid;grid-template-columns:1fr 1fr;gap:28px;align-items:start}.list{padding:0;list-style:none;margin:18px 0}.list li{padding:11px 0;border-bottom:1px solid var(--line);font-size:14px}.list li:before{content:"✦";color:var(--gold);margin-right:10px}
+.path{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}.path .tile{padding:20px}.path h3{margin-top:0}
+.steps{counter-reset:step}.step{position:relative;padding:0 0 22px 48px}.step:before{counter-increment:step;content:counter(step);position:absolute;left:0;top:0;width:30px;height:30px;border-radius:50%;background:var(--wine);color:#fff;display:grid;place-items:center;font-size:12px;font-weight:700}
+.sop{display:grid;grid-template-columns:1fr 1fr;gap:18px}.sop h3{font:21px Georgia;color:var(--wine);margin:0 0 12px}.sop ul{padding-left:20px;margin:0}.sop li{margin:8px 0;color:#51494a;font-size:13px}
+form{display:grid;gap:15px}.field{display:grid;gap:6px}.field label{font-size:12px;font-weight:700;color:#4b3b3e}.field input,.field select,.field textarea{width:100%;padding:12px 13px;border:1px solid #d9cdc6;border-radius:5px;background:#fff;font:14px inherit;color:var(--ink)}.field input:focus,.field select:focus{outline:2px solid #c9a9a1;border-color:var(--wine)}
+.consent{background:#f6f1eb;border:1px solid var(--line);border-radius:7px;padding:17px}.consent h3{font:19px Georgia;color:var(--wine);margin:0 0 6px}.consent p{font-size:12px;color:var(--muted);margin:0 0 12px}.choice{display:flex;gap:10px;align-items:flex-start;padding:10px 0;font-size:13px}.choice input{accent-color:var(--wine);margin-top:4px}.choice strong{display:block}.choice span{color:var(--muted);font-size:11px}
+.notice{display:none;padding:12px;border-radius:5px;font-size:13px}.notice.ok{display:block;background:#e8f1e9;color:#24532e}.notice.no{display:block;background:#f8e9e8;color:#822b2b}
+footer{background:#2c2023;color:#eee4e0;padding:35px 0}.foot{display:flex;justify-content:space-between;gap:20px;align-items:center}.foot p{font-size:12px;color:#c8b8b5;margin:4px 0}.foot .brand{color:#fff}
+@media(max-width:800px){.grid{grid-template-columns:repeat(2,1fr)}.links{display:none}.two,.sop{grid-template-columns:1fr}.hero{padding:65px 0}.path{grid-template-columns:1fr}}
+@media(max-width:460px){.grid{grid-template-columns:1fr}.foot{display:block}.navcta{padding:10px 12px}}
+</style>
+</head>
+<body>
+<header><div class="wrap nav">
+  <a class="brand" href="#home">TAVTEODE <small>BUSINESS OPPORTUNITY PLATFORM</small></a>
+  <nav class="links"><a href="#peluang">Peluang</a><a href="#sales-network">Sales Network</a><a href="#kemitraan">Kemitraan</a></nav>
+  <a class="navcta" href="#daftar">Gabung Network</a>
+</div></header>
+
+<main id="home">
+<section class="hero"><div class="wrap">
+  <div class="eyebrow">BUSINESS OPPORTUNITY PLATFORM</div>
+  <h1>Temukan Peluang. Bangun Kolaborasi. Tumbuh Bersama.</h1>
+  <p>TAVTEODE membuka ruang bagi individu, kelompok, dan mitra bisnis untuk membangun jaringan, mengembangkan peluang penjualan, serta menjalin kerja sama yang saling bertumbuh.</p>
+  <div class="hero-actions"><a class="btn light" href="#peluang">Jelajahi Peluang</a><a class="btn" style="background:transparent;border:1px solid #d9c4c1" href="#kemitraan">Mulai Kolaborasi</a></div>
+  <p class="disclaimer">Peluang penghasilan dan hasil kerja sama bergantung pada aktivitas, transaksi yang berhasil, serta kesepakatan dan ketentuan resmi TAVTEODE.</p>
+</div></section>
+
+<section id="peluang"><div class="wrap">
+  <div class="section-head"><div class="kicker">Ruang peluang TAVTEODE</div><h2>Satu platform, beragam kesempatan.</h2><p>TAVTEODE mempertemukan individu, kelompok, pelanggan, dan organisasi melalui aktivitas penjualan serta peluang kerja sama yang dapat dikembangkan bersama.</p></div>
+  <div class="grid">
+    <article class="tile"><div class="num">01</div><h3>Sales Network</h3><p>Bergabung secara individu atau membangun jaringan penjualan bersama kelompok.</p></article>
+    <article class="tile"><div class="num">02</div><h3>Business Partnership</h3><p>Temukan peluang kerja sama dengan perusahaan, institusi, komunitas, dan penyelenggara acara.</p></article>
+    <article class="tile"><div class="num">03</div><h3>Product Opportunities</h3><p>Kembangkan penjualan melalui produk dan layanan TAVTEODE sesuai kebutuhan pasar.</p></article>
+    <article class="tile"><div class="num">04</div><h3>Network Growth</h3><p>Bangun relasi, pengalaman, dan kolaborasi untuk membuka peluang baru.</p></article>
+  </div>
+</div></section>
+
+<section class="soft" id="sales-network"><div class="wrap two">
+  <div><div class="kicker">Sales Network</div><div class="section-head"><h2>Raih Rp1 Juta Bersama TAVTEODE.</h2><p>Ubah relasi menjadi peluang penghasilan. Bangun jaringan, temukan pelanggan, dan berkembang bersama TAVTEODE.</p></div>
+    <div class="path">
+      <article class="tile"><h3>Sales</h3><p>Jalankan aktivitas penjualan secara mandiri, temukan pelanggan, dan kembangkan peluang dari jaringan yang kamu miliki.</p></article>
+      <article class="tile"><h3>Sales Kelompok</h3><p>Bangun aktivitas penjualan bersama tim dengan koordinator yang membantu mengatur komunikasi dan koordinasi anggota.</p></article>
+    </div>
+    <p style="font-size:11px;color:var(--muted);margin-top:14px">Target Rp1 juta merupakan simulasi peluang, bukan janji atau jaminan pendapatan. Hasil bergantung pada transaksi yang berhasil dan ketentuan komisi resmi.</p>
+    <a class="btn" href="#daftar">Mulai Bergabung</a>
+  </div>
+  <div class="panel" id="kemitraan"><div class="kicker">Business Partnership</div><h2 style="font:28px Georgia;color:var(--wine)">Kembangkan peluang kerja sama bersama TAVTEODE.</h2>
+    <p style="font-size:13px;color:var(--muted)">TAVTEODE membuka kesempatan kolaborasi untuk perusahaan, kantor, pabrik, sekolah, komunitas, institusi, dan penyelenggara acara yang membutuhkan layanan makanan atau catering.</p>
+    <ul class="list"><li><strong>Corporate Catering</strong> — kebutuhan konsumsi kantor dan perusahaan.</li><li><strong>Institutional Catering</strong> — kebutuhan sekolah, pabrik, dan institusi.</li><li><strong>Event Catering</strong> — konsumsi rapat, acara, pertemuan, dan kegiatan komunitas.</li><li><strong>Long-Term Partnership</strong> — peluang kerja sama rutin harian, mingguan, atau bulanan.</li></ul>
+    <p style="font-size:13px;color:var(--muted)">Setiap kebutuhan dapat dikonsultasikan agar penawaran disesuaikan dengan jumlah pesanan, jadwal, menu, dan kebutuhan mitra.</p>
+  </div>
+</div></section>
+
+<section id="cara-kerja"><div class="wrap">
+  <div class="section-head"><div class="kicker">How It Works</div><h2>Proses yang jelas dan terarah.</h2><p>Setiap peluang ditindaklanjuti melalui komunikasi, pencatatan kebutuhan, pemeriksaan admin, dan kesepakatan yang jelas.</p></div>
+  <div class="two">
+    <div class="steps">
+      <div class="step"><strong>Kenali peluang dan bergabung</strong><div style="font-size:13px;color:var(--muted)">Pilih untuk bergabung sebagai Sales atau Sales Kelompok, lalu pelajari produk dan pedoman TAVTEODE.</div></div>
+      <div class="step"><strong>Bangun relasi dan identifikasi kebutuhan</strong><div style="font-size:13px;color:var(--muted)">Kenali kebutuhan pelanggan atau calon mitra, lalu sampaikan informasi layanan dan produk secara resmi.</div></div>
+      <div class="step"><strong>Admin meninjau peluang</strong><div style="font-size:13px;color:var(--muted)">Admin memeriksa informasi calon pelanggan, kebutuhan kerja sama, dan pencatatan transaksi.</div></div>
+      <div class="step"><strong>Penawaran dan kesepakatan</strong><div style="font-size:13px;color:var(--muted)">TAVTEODE membahas kebutuhan, menyiapkan penawaran, dan menyepakati ketentuan kerja sama atau pemesanan.</div></div>
+      <div class="step"><strong>Pelaksanaan kerja sama atau pesanan</strong><div style="font-size:13px;color:var(--muted)">Pesanan diproses sesuai kesepakatan dan diperiksa oleh tim TAVTEODE.</div></div>
+      <div class="step"><strong>Evaluasi dan tindak lanjut</strong><div style="font-size:13px;color:var(--muted)">Transaksi sales dicatat untuk perhitungan komisi, sementara kerja sama mitra dapat dievaluasi untuk peluang lanjutan.</div></div>
+    </div>
+    <div class="panel"><h3 style="font:22px Georgia;color:var(--wine);margin-top:0">Status aktivitas sales</h3>
+      <ul class="list"><li><strong>Menunggu verifikasi</strong> — transaksi sedang diperiksa.</li><li><strong>Menunggu pembayaran</strong> — pelanggan belum melunasi.</li><li><strong>Pesanan diproses</strong> — pembayaran diverifikasi.</li><li><strong>Komisi tertunda</strong> — pesanan selesai, menunggu rilis admin.</li><li><strong>Saldo tersedia</strong> — komisi sudah dirilis admin.</li><li><strong>Pengajuan pencairan</strong> — menunggu persetujuan dan transfer.</li><li><strong>Sudah dibayar</strong> — pembayaran komisi tercatat.</li></ul>
+      <p style="font-size:12px;color:var(--muted)">Status transaksi, komisi, dan pencairan mengikuti pemeriksaan serta ketentuan resmi TAVTEODE.</p>
+    </div>
+  </div>
+</div></section>
+
+<section class="soft" id="sop"><div class="wrap">
+  <div class="section-head"><div class="kicker">Guidelines</div><h2>Pedoman dan standar kerja sama.</h2><p>Setiap anggota network dan pihak yang menjalin kerja sama wajib menjaga komunikasi, kejelasan informasi, serta nama baik TAVTEODE.</p></div>
+  <div class="sop">
+    <div class="panel"><h3>Kewajiban Sales Network</h3><ul>
+      <li>Mengisi data pendaftaran dengan benar dan dapat dihubungi.</li>
+      <li>Mempelajari produk, harga, ketentuan pemesanan, dan informasi resmi.</li>
+      <li>Menggunakan materi promosi resmi TAVTEODE.</li>
+      <li>Menawarkan produk secara jujur, sopan, dan tidak menyesatkan.</li>
+      <li>Mencatat data pesanan pelanggan secara akurat melalui sistem yang disediakan.</li>
+      <li>Menjaga komunikasi dan hubungan baik dengan pelanggan.</li>
+      <li>Menjaga nama baik TAVTEODE dan kerahasiaan data pelanggan.</li>
+    </ul></div>
+    <div class="panel"><h3>Hal yang tidak diperbolehkan</h3><ul>
+      <li>Membuat transaksi, pelanggan, atau bukti pembayaran palsu.</li>
+      <li>Mengklaim pelanggan atau transaksi milik sales lain.</li>
+      <li>Mengubah harga, memberi diskon, atau membuat janji tanpa izin admin.</li>
+      <li>Menerima uang pelanggan ke rekening pribadi tanpa persetujuan tertulis.</li>
+      <li>Memalsukan laporan, komisi, atau bukti transaksi.</li>
+      <li>Menyebarkan data pelanggan tanpa izin.</li>
+      <li>Menggunakan nama TAVTEODE untuk kepentingan di luar kewenangan.</li>
+    </ul></div>
+    <div class="panel"><h3>Komitmen TAVTEODE</h3><ul>
+      <li>Menyediakan informasi produk, harga, dan aturan penjualan.</li>
+      <li>Memeriksa transaksi dan atribusi sales secara wajar.</li>
+      <li>Menghitung komisi berdasarkan transaksi yang memenuhi syarat.</li>
+      <li>Menyediakan riwayat transaksi dan status komisi yang transparan.</li>
+      <li>Menginformasikan keputusan verifikasi dan pencairan kepada anggota.</li>
+    </ul></div>
+    <div class="panel"><h3>Ketentuan transaksi dan komisi</h3><ul>
+      <li>Komisi dihitung berdasarkan skema resmi yang ditetapkan TAVTEODE.</li>
+      <li>Komisi diproses setelah pesanan diserahkan dan diverifikasi admin.</li>
+      <li>Pembayaran pelanggan wajib masuk melalui kanal resmi TAVTEODE.</li>
+      <li>Admin berwenang memeriksa, merilis saldo, dan menyetujui pencairan.</li>
+      <li>Transaksi batal, refund, atau koreksi dapat memengaruhi komisi sesuai hasil pemeriksaan.</li>
+    </ul></div>
+  </div>
+</div></section>
+
+<section id="daftar"><div class="wrap two">
+  <div><div class="kicker">Join TAVTEODE</div><div class="section-head"><h2>Bergabung dalam Sales Network.</h2><p>Daftarkan diri sebagai Sales atau Sales Kelompok. Baca pedoman terlebih dahulu dan pastikan data kontak yang kamu berikan aktif.</p></div>
+    <div class="panel"><h3 style="font:22px Georgia;color:var(--wine);margin-top:0">Proses pendaftaran</h3><p style="font-size:13px;color:var(--muted)">Pastikan nomor WhatsApp aktif. Admin akan menghubungi calon anggota untuk pemeriksaan dan proses aktivasi. Formulir pada versi ini belum tersambung ke Google Sheets atau database.</p></div>
+  </div>
+  <div class="panel">
+    <form id="registerForm">
+      <div class="field"><label for="nama">Nama lengkap</label><input id="nama" name="nama" required placeholder="Nama sesuai identitas"></div>
+      <div class="field"><label for="wa">Nomor WhatsApp</label><input id="wa" name="wa" type="tel" required placeholder="08xxxxxxxxxx"></div>
+      <div class="field"><label for="email">Email (opsional)</label><input id="email" name="email" type="email" placeholder="nama@email.com"></div>
+      <div class="field"><label for="jalur">Jenis keanggotaan</label><select id="jalur" name="jalur" required><option value="">Pilih jenis keanggotaan</option><option>Sales</option><option>Sales Kelompok</option></select></div>
+      <div class="field"><label for="pengalaman">Pengalaman atau jaringan yang dimiliki (opsional)</label><textarea id="pengalaman" rows="3" placeholder="Contoh: relasi sekolah, komunitas, kantor, atau pengalaman penjualan"></textarea></div>
+      <div class="consent">
+        <h3>Persetujuan SOP</h3>
+        <p>Dengan memilih setuju, kamu menyatakan telah membaca, memahami, dan bersedia mengikuti pedoman serta ketentuan Sales Network TAVTEODE.</p>
+        <label class="choice"><input type="radio" name="persetujuan" value="setuju" required><div><strong>SETUJU</strong><span>Saya menerima dan bersedia mengikuti pedoman serta ketentuan Sales Network TAVTEODE.</span></div></label>
+        <label class="choice"><input type="radio" name="persetujuan" value="tidak"><div><strong>TIDAK SETUJU</strong><span>Saya tidak menerima ketentuan dan memahami bahwa pendaftaran tidak dapat dilanjutkan.</span></div></label>
+      </div>
+      <div id="notice" class="notice" role="status"></div>
+      <button class="btn" type="submit">Kirim Pendaftaran</button>
+      <p style="font-size:10px;color:var(--muted);margin:0">Data pendaftaran digunakan untuk proses rekrutmen dan administrasi Sales Network TAVTEODE. Jangan masukkan data sensitif yang tidak diperlukan.</p>
+    </form>
+  </div>
+</div></section>
+</main>
+<footer><div class="wrap foot"><div><div class="brand">TAVTEODE <small style="color:#c8b8b5">BUSINESS OPPORTUNITY PLATFORM</small></div><p>Build Opportunities. Grow Together.</p></div><p>© 2026 TAVTEODE. Seluruh hak dilindungi.</p></div></footer>
+<script>
+const form=document.getElementById('registerForm');
+const notice=document.getElementById('notice');
+form.addEventListener('submit',function(e){
+ e.preventDefault();
+ const choice=form.querySelector('input[name="persetujuan"]:checked');
+ if(!choice){notice.className='notice no';notice.textContent='Silakan pilih Setuju atau Tidak Setuju terlebih dahulu.';return;}
+ if(choice.value==='tidak'){notice.className='notice no';notice.textContent='Pendaftaran tidak dapat dilanjutkan karena kamu memilih Tidak Setuju terhadap SOP.';return;}
+ if(!form.reportValidity())return;
+ notice.className='notice ok';
+ notice.textContent='Persetujuan SOP berhasil dipilih. Ini masih tampilan prototipe: data belum dikirim atau disimpan. Hubungkan formulir ke backend/database sebelum website dipakai untuk pendaftaran sungguhan.';
+});
+</script>
+</body>
+</html>
